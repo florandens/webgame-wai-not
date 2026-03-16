@@ -1,0 +1,15 @@
+code voor werking met API:
+alles van database start vanaf lijn 704-794, de data base die ik zelf heb opgesteld werkt met user_id om zo juist return waarde te krijgen. wat er moet gebeuren is deze id veranderen naar de game naam.
+Voor eht te laten werken heb ik al dingen klaar gezet: 
+	lijn 7010: hierbij is er een if met een or deze or gaat er van uit dat iemnand nog niet gespeeld heeft score null terug krijgt (ben niet zeker moest het een ander waarde zijn mag u die or aan passen)
+	lijn 721 vervangen door lijn 722
+	lijn 740 vervangen door lijn 741 (moest het zo juist zijn)
+	lijn 759 vervangen door lijn 760
+	lijn 771 tot lijn 776 vervangen door lijn 777 (hier kijk ik of er user was mee gegeven om in mijn json ook een online te krijgen, moest er geen gebruiker in gelogt zijn ga ik van uit dat log_in value overal false is)
+	
+	functie ingelogd_opvragen, staat er in omdat we niet zeker zijn of dat ookal ben je niet in gelogd bij het op vragen van score u logged_in zeker alles false is
+	lijn 784 vervangen door 785
+	lijn 793 vervangen door 794
+	
+in de lijnen die vervangen zijn heb ik "gamename" gezet deze variable zou wel moeten gedeclareerd worden, op lijn 23 staat de user_id die ik gebruikt heb die var mag vervangen worden door:
+var gamename = (welke naam je wilt geven aan onze game)
